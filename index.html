@@ -143,6 +143,12 @@ nav button:hover .ni svg [class],nav button.on .ni svg [class]{animation-duratio
 .lpa .dsh{stroke-dasharray:6 10;animation:dsh 2.5s linear infinite}.lpa .fw{transform-box:fill-box;transform-origin:left center;animation:wv2 2s ease-in-out infinite}@keyframes wv2{50%{transform:skewY(6deg) scaleX(.93)}}
 .lpa .fg{animation:fgd 30s ease-in-out infinite alternate}.lpa .rv{animation-direction:alternate-reverse}@keyframes fgd{to{transform:translateX(160px)}}.lpa .fl{transform-box:fill-box;transform-origin:center;animation:fy 9s ease-in-out infinite alternate}.lpa .st{animation:tw 3s ease-in-out infinite}
 @media(max-width:900px){.lpn{display:none}.lpt,.lph{padding-left:26px;padding-right:26px}.lpc,.lps{position:relative;left:auto;right:auto;top:auto;bottom:auto;transform:none;margin:22px 26px;width:auto}}
+.lp{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,390px);grid-template-rows:auto 1fr auto;column-gap:40px;padding-bottom:36px}
+.lpt{grid-column:1/-1;grid-row:1}.lph{grid-column:1;grid-row:2;align-self:center;max-width:none;padding:2vh 48px}
+.lps,.lpc{position:relative;left:auto;right:auto;top:auto;bottom:auto;transform:none}
+.lps{grid-column:2;grid-row:2;align-self:center;margin:0 48px 0 0;width:auto}.lpc{grid-column:1;grid-row:3;margin:0 0 0 48px;width:min(360px,100%)}
+.lph h1{font-size:clamp(72px,min(12vw,21vh),190px)}
+@media(max-width:900px){.lp{grid-template-columns:minmax(0,1fr)}.lph,.lps,.lpc{grid-column:1;margin:0 22px}.lph{grid-row:2;padding:10px 4px}.lps{grid-row:3;margin:18px 22px}.lpc{grid-row:4;margin:18px 22px;width:auto}.lpt{padding:28px 24px}.lps h3{font-size:26px}}
 :focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body><div class="bgfx" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div>
@@ -324,7 +330,7 @@ else if(a==='report')report();
 else if(a==='tg'){S.p.target=+d.v;save();render()}
 else if(a==='lg'){const n=$('#sun')?.value,m=$('#sue')?.value;S.lang=d.v;save();render();if(!S.reg){openLp();if($('#sun')){$('#sun').value=n||'';$('#sue').value=m||''}}}
 else if(a==='sg'){LT=+d.v;document.querySelectorAll('.lps .chip').forEach(c=>c.classList.toggle('on',+c.dataset.v===LT))}
-else if(a==='su'){const n=($('#sun').value||'').trim();if(!n){$('#sun').focus();$('.lps').animate([{transform:'translate(0,-50%)'},{transform:'translate(-8px,-50%)'},{transform:'translate(8px,-50%)'},{transform:'translate(0,-50%)'}],{duration:300});return}S.p.name=n;S.p.email=($('#sue').value||'').trim();S.p.target=LT;S.reg=1;save();closeLp()}
+else if(a==='su'){const n=($('#sun').value||'').trim();if(!n){$('#sun').focus();$('.lps').animate([{transform:'translateX(0)'},{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'translateX(0)'}],{duration:300});return}S.p.name=n;S.p.email=($('#sue').value||'').trim();S.p.target=LT;S.reg=1;save();closeLp()}
 else if(a==='lc'){S.reg=1;save();closeLp()}
 else if(a==='rs1'){RS=1;render()}
 else if(a==='rs0'){RS=0;render()}
